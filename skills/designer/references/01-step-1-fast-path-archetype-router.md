@@ -1,0 +1,16 @@
+## ⚡ Step 1: Fast-Path Archetype Router
+
+| Command Mode | Primary Stack & Modules Loaded | Deliverable & Quality Gate |
+| :--- | :--- | :--- |
+| **`/designer component <name>`** | [`/modern-web-guidance`](../../modern-web-guidance/SKILL.md) + [`shadcn-ui`](../modules/shadcn-ui/SKILL.md) + [`design-emil-design-eng`](../modules/design-emil-design-eng/SKILL.md) | Atomic TS/React component with keyboard a11y & focus states |
+| **`/designer landing <product>`** | [`frontend-design`](../modules/frontend-design/SKILL.md) + [`design-impeccable`](../modules/design-impeccable/SKILL.md) + [`ui-ux-pro-max`](../modules/ui-ux-pro-max/SKILL.md) + [`awwwards-craft`](../modules/awwwards-craft/SKILL.md) | Distinct visual world (anti-slop), Bento/editorial grid, responsive |
+| **`/designer dashboard <domain>`** | [`design-impeccable`](../modules/design-impeccable/SKILL.md) (*Operate*) + [`react-best-practices`](../modules/react-best-practices/SKILL.md) + [`shadcn-ui`](../modules/shadcn-ui/SKILL.md) | High-density accessible tables, metric cards, filter bars |
+| **`/designer audit <path/url>`** | [`web-design-guidelines`](../modules/web-design-guidelines/SKILL.md) + [`design-break-ui`](../modules/design-break-ui/SKILL.md) + [`design-animation-performance`](../modules/design-animation-performance/SKILL.md) | Line-by-line `file:line` WCAG 2.2 AA, overflow & 60fps report |
+| **`/designer parallax <target>`** | [`threejs-parallax`](../modules/threejs-parallax/SKILL.md) + [`frontend-design`](../modules/frontend-design/SKILL.md) + [`design-gestures`](../modules/design-gestures/SKILL.md) | 2.5D layered Three.js scene on transparent PNGs, mouse and scroll parallax, reduced-motion fallback |
+| **`/designer library <need>`** | [`kibo-ui`](../modules/kibo-ui/SKILL.md) / [`watermelon-ui`](../modules/watermelon-ui/SKILL.md) / [`bencho`](../modules/bencho/SKILL.md) / [`animate-ui`](../modules/animate-ui/SKILL.md) / [`shadcn-ui`](../modules/shadcn-ui/SKILL.md) | Pick a ready component that fits the need, copy it in, then `/designer audit` |
+| **`/designer ux <product>`** | [`ux-toolkit`](../modules/ux-toolkit/SKILL.md) + [`design-prototype`](../modules/design-prototype/SKILL.md) + [`knobs`](../modules/knobs/SKILL.md) | Research, IA, journey and usability plan, then prototype and test across devices, locales and motion settings |
+| **`/designer look <task>`** | [`design-craft`](../../design-craft/SKILL.md) (brief, reference, draft, critique, fix) + the module from its table | Any visual task: a landing page, footer, navbar, call-to-action, font pairing, background effect. Free references only |
+| **`/designer native <asset>`** | [`art_connect`](../../art_connect/SKILL.md) (VectorCraft logos, DesignCraft layouts and posters, PhotoCraft photos, FigCraft interfaces) + [`design-craft`](../../design-craft/SKILL.md) | Editable native file plus exported SVG/PNG/PDF, reopened and checked |
+| **`/designer motion <target>`** | [`design-animate`](../modules/design-animate/SKILL.md) + [`design-gestures`](../modules/design-gestures/SKILL.md) + [`lottie-animator`](../modules/lottie-animator/SKILL.md) (Lottie files) + [`design-choreograph`](../modules/design-choreograph/SKILL.md) | Spring physics, 20–50ms stagger, GPU compositor-only motion |
+
+---

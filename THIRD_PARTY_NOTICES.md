@@ -25,8 +25,20 @@ Licenses were checked against each upstream repository's `LICENSE` file on 2026-
 | `skills/security/modules/cli-security-guardian`, `skills/repo-ops/modules/pr-triage`, `repo-recap` | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Apache-2.0 (text in `LICENSES/Apache-2.0.txt`) | See upstream |
 | `skills/testing/modules/gh-fix-ci` | Bundled `LICENSE.txt` | Apache-2.0 | See file |
 | `skills/testing` (3 modules adapted from addyosmani/agent-skills) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | Addy Osmani |
+| `skills/designer/modules/design-impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 (`LICENSE.md` and `NOTICE.md` kept in the folder) | See file |
+| `skills/designer/modules/hallmark` | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | MIT (`LICENSE` kept in the folder) | Hallmark contributors |
+| `skills/designer/modules/ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT (text in `LICENSES/MIT-ui-ux-pro-max-skill.txt`) | Next Level Builder |
+| `skills/designer/modules/ux-toolkit` | [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) | MIT (`LICENSE` kept in the folder) | MC Dean |
+| `skills/designer/modules/interrupt-ui` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT (`LICENSE.md` kept in the folder) | Emil Kowalski |
+| `skills/designer/modules/lottie-animator` | [obeskay/lottie-animator-skill](https://github.com/obeskay/lottie-animator-skill) | MIT (`LICENSE` kept in the folder) | obeskay |
+| `skills/designer/modules/frontend-design`, `theme-factory`, `brand-guidelines`, `algorithmic-art`, `slack-gif-creator`, `web-artifacts-builder` | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 (`LICENSE.txt` kept in each folder) | Anthropic |
+| `skills/modern-web-guidance` | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 (text in `LICENSES/Apache-2.0.txt`) | Google |
+| `skills/kibo-ui` | [shadcnblocks/kibo](https://github.com/shadcnblocks/kibo) | MIT (`LICENSE.md` kept in the folder) | See file |
+| `skills/watermelon-ui`, `skills/make-interfaces-feel-better` | [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform) | MIT (`LICENSE` kept in each folder) | See file |
+| `skills/bencho` | [cabralorenzo/bencho](https://github.com/cabralorenzo/bencho) | MIT (`LICENSE` kept). Two sounds are rebuilt from [cuelume](https://cuelume.dev) by Daniel Belyi, MIT. The Bencho name and goat mark are not covered by the license | Lorenzo Cabra |
+| `skills/better-interface-pack` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | MIT (`LICENSE` kept in the folder) | See file |
 
-The skills `migration`, `maintenance`, `student-app-builder`, `replica`, `reverse-engineer-anything`, `version-control`, `project-kt`, `multi-agent-basic`, `karpathy` and the `repo-ops` modules `issue-triage` and `pr-review` have no recorded upstream and are published as original work under the root MIT license.
+The skills `migration`, `maintenance`, `student-app-builder`, `replica`, `reverse-engineer-anything`, `design-craft`, `graphviz`, `version-control`, `project-kt`, `multi-agent-basic`, `karpathy` and the `repo-ops` modules `issue-triage` and `pr-review` have no recorded upstream and are published as original work under the root MIT license.
 
 Where a module was modified, it is marked as adapted in its `PROVENANCE.md`.
 
@@ -45,5 +57,10 @@ These were in the original skill set but are not redistributed because a license
 | `security/modules/better-auth` | better-auth skills | No license found upstream |
 | `security/modules/semgrep-rules` | Based on [trailofbits/skills](https://github.com/trailofbits/skills) | CC-BY-SA-4.0 (share-alike), not compatible with this repo's MIT license |
 | `testing/modules/property-based-testing` | Based on [trailofbits/skills](https://github.com/trailofbits/skills) | CC-BY-SA-4.0 (share-alike), same reason |
+| `animate-ui` (standalone and inside `designer`) | [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) | MIT plus Commons Clause: components may not be redistributed in original form, alone or in a bundle |
+| `unstill` | unstill.dev | Pointer only, no public repo, no license stated |
+| `designer/modules/design-taste-frontend`, `logo-design`, `canvas-design` | leonxlnx/taste-skill, kaankiziltug/logo-design-skill, anthropics/skills | MIT or Apache upstream, but they carry about 55 MB of photos, logo libraries and fonts whose individual licenses I did not verify |
+| `designer/modules/react-best-practices`, `composition-patterns`, `react-view-transitions`, `web-design-guidelines`, `shadcn-ui` | vercel-labs/agent-skills and others | No license found upstream |
+| `designer/modules` animation and `design-*` modules (for example `design-animate`, `design-choreograph`, `design-gestures`, `knobs`, `fix-layout-shift`) | Several, mostly [emilkowalski/skills](https://github.com/emilkowalski/skills) | No license file shipped with the module and no per-module origin recorded, so I could not confirm the terms |
 
 Install the upstream versions directly if you want them.

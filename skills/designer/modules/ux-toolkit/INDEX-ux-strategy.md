@@ -1,0 +1,18 @@
+# UX Toolkit (Owl-Listener designer-skills, MIT): ux-strategy
+
+Open only the chosen skill's SKILL.md (its own references/scripts sit beside it).
+
+| Skill | Use for | ~tokens | File |
+|---|---|---|---|
+| `business-design` | Read financials, map competitive landscapes, and argue design decisions in the language of value. Use when defending design to commercial stakeholders... | 1088 | [skills/ux-strategy/business-design/SKILL.md](skills/ux-strategy/business-design/SKILL.md) |
+| `competitive-analysis` | Compare UX patterns, features, strengths, and gaps across rival products. Use when you need to know what others actually do. For deliberately adopting... | 366 | [skills/ux-strategy/competitive-analysis/SKILL.md](skills/ux-strategy/competitive-analysis/SKILL.md) |
+| `content-strategy` | Define what content a product needs, how it is structured, and who owns it. Use when content itself is the problem. For the words in the interface use... | 854 | [skills/ux-strategy/content-strategy/SKILL.md](skills/ux-strategy/content-strategy/SKILL.md) |
+| `design-brief` | Write a project brief — problem space, constraints, audience, and success criteria. Use at kickoff for one specific project. For long-horizon aspirati... | 308 | [skills/ux-strategy/design-brief/SKILL.md](skills/ux-strategy/design-brief/SKILL.md) |
+| `design-principles` | Define actionable principles that resolve trade-offs when the team disagrees. Use when the same decisions keep getting relitigated. For a single proje... | 302 | [skills/ux-strategy/design-principles/SKILL.md](skills/ux-strategy/design-principles/SKILL.md) |
+| `experience-map` | Map the full ecosystem of touchpoints, channels, and relationships across a service. Use when the experience spans more than one product. For one pers... | 353 | [skills/ux-strategy/experience-map/SKILL.md](skills/ux-strategy/experience-map/SKILL.md) |
+| `information-architecture` | Design content structure, hierarchy, labelling, and the navigation model. Use when organising what exists. For the UI that exposes it use `navigation-... | 843 | [skills/ux-strategy/information-architecture/SKILL.md](skills/ux-strategy/information-architecture/SKILL.md) |
+| `metrics-definition` | Define UX metrics and KPIs that connect design decisions to measurable outcomes. Use when choosing what to measure. For presenting the results afterwa... | 310 | [skills/ux-strategy/metrics-definition/SKILL.md](skills/ux-strategy/metrics-definition/SKILL.md) |
+| `north-star-vision` | Articulate a long-horizon product vision that aligns teams and anchors strategy. Use when direction is contested or absent. For near-term project scop... | 305 | [skills/ux-strategy/north-star-vision/SKILL.md](skills/ux-strategy/north-star-vision/SKILL.md) |
+| `opportunity-framework` | Identify, score, and prioritise design opportunities against impact and effort. Use when there are more ideas than capacity. For framing the one you c... | 281 | [skills/ux-strategy/opportunity-framework/SKILL.md](skills/ux-strategy/opportunity-framework/SKILL.md) |
+| `service-blueprint` | Map service delivery across frontstage actions, backstage processes, and supporting systems. Use when staff and operations are part of the experience.... | 1023 | [skills/ux-strategy/service-blueprint/SKILL.md](skills/ux-strategy/service-blueprint/SKILL.md) |
+| `stakeholder-alignment` | Build alignment artifacts — responsibility matrices, decision rights, and communication plans. Use when unclear ownership stalls decisions. For persua... | 319 | [skills/ux-strategy/stakeholder-alignment/SKILL.md](skills/ux-strategy/stakeholder-alignment/SKILL.md) |

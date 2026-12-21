@@ -11,6 +11,8 @@
 - `security/modules/agent-skill-antivirus` is a scanner. Its source contains detection patterns for secrets, exfiltration and dangerous commands, so a naive grep of this repo for words like `sk-ant-` will match those patterns. They are rules, not leaked values.
 - That scanner can download a skill from a URL or GitHub when you ask it to scan one. It does not fetch anything on its own.
 
+- The `designer` skill's `hallmark` and `design-impeccable` modules ship Node scripts that capture screenshots, call an image-generation API when you configure one, or run a local preview server. Read `scripts/` in those modules before running them.
+
 ## Your responsibility
 
 Skills and their hook scripts run with your agent's permissions. Read them before installing, and keep your own secrets out of any skill folder.

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge"></a>
-  <img alt="20 skills" src="https://img.shields.io/badge/skills-20-58a6ff?style=for-the-badge">
+  <img alt="29 skills" src="https://img.shields.io/badge/skills-29-58a6ff?style=for-the-badge">
   <img alt="19 modules" src="https://img.shields.io/badge/sop%20modules-19-bc8cff?style=for-the-badge">
   <img alt="Claude Code" src="https://img.shields.io/badge/for-Claude%20Code-d29922?style=for-the-badge">
   <a href="SECURITY.md"><img alt="Audited for secrets and personal data" src="https://img.shields.io/badge/audited-secrets%20%2B%20PII-8b949e?style=for-the-badge"></a>
@@ -195,7 +195,7 @@ Size L and XL work walks four stages in order. Small tasks skip this and go stra
 
 ## 📦 What's in the box
 
-Twenty skills in two groups: the **core** that `/sop` always leans on, and the **engineering lane** it routes to for testing, security, migrations and more. Open any row for what it does and when it matters.
+Twenty-nine skills in three groups: the **core** that `/sop` always leans on, the **engineering lane** it routes to for testing, security, migrations and more, and the **design lane** for UI work (archetype 2). Open any row for what it does and when it matters.
 
 ### Core
 
@@ -376,6 +376,66 @@ Use these only on software you have the right to analyze.
 
 </details>
 
+### Design lane
+
+Archetype 2 (Modern Web UI) routes here. Rule one of the lane: check what the platform already gives you before writing custom code.
+
+<details>
+<summary><b><code>designer</code></b>: the UI and UX director</summary>
+
+<br>
+
+A router with a few hard floor rules for every UI task: query platform primitives first (`<dialog>`, popovers, container queries, view transitions), ban template-looking output, declare design tokens once, and meet accessibility and performance gates. It picks one bold idea and one named style per job.
+
+Bundled modules: **design-impeccable** (design, critique, audit and polish), **hallmark** (an anti-slop linter and theme tools), **ui-ux-pro-max** (searchable styles, palettes and font pairings), **ux-toolkit** (UX research, personas, journey maps and heuristic reviews), **interrupt-ui**, **lottie-animator**, and the small utility modules **frontend-design**, **theme-factory**, **brand-guidelines**, **algorithmic-art**, **slack-gif-creator** and **web-artifacts-builder**.
+
+</details>
+
+<details>
+<summary><b><code>design-craft</code></b>: a loop for raising visual quality</summary>
+
+<br>
+
+Brief, find a reference, draft, critique, fix, verify. Works for web pages, slides, documents and video frames, with a checklist per output type.
+
+</details>
+
+<details>
+<summary><b><code>modern-web-guidance</code></b>: look up modern web best practice first</summary>
+
+<br>
+
+A searchable set of current HTML, CSS and client-side JS guidance: dialogs, popovers, tables, dark mode, container queries, view transitions, forms, accessibility and Core Web Vitals. It is meant to run before you hand-write the same thing.
+
+</details>
+
+<details>
+<summary><b><code>graphviz</code></b>: architecture and flow diagrams as DOT</summary>
+
+<br>
+
+Design, generate, style and render workflows, state machines, ERDs, decision trees, network topologies and call graphs with four ready-made themes.
+
+</details>
+
+<details>
+<summary><b><code>kibo-ui</code></b>, <b><code>watermelon-ui</code></b> and <b><code>bencho</code></b>: ready-made React components</summary>
+
+<br>
+
+Component sources your agent can pull into a shadcn/ui project. **kibo-ui** adds composable pieces such as a dropzone, color picker, kanban and calendar. **watermelon-ui** is a free, source-backed component and block catalog. **bencho** has 43 interactive blocks (toast stack, signature pad, rolling counter and more) plus UI sounds.
+
+</details>
+
+<details>
+<summary><b><code>better-interface-pack</code></b> and <b><code>make-interfaces-feel-better</code></b>: polish</summary>
+
+<br>
+
+Design-engineering details: shadows, borders, radius, typography, hover and press states, enter and exit animation, optical alignment, and the interface-copy and accessibility passes that turn a working screen into a good one.
+
+</details>
+
 ### Modules inside `sop`
 
 <details>
@@ -528,7 +588,8 @@ Only modules whose license allows redistribution are included. Everything left o
 | Skill | Used for |
 | :-- | :-- |
 | `context-mode` | Output quarantine. Source-available under the Elastic License 2.0, so it is not redistributed here |
-| `designer`, `design-craft`, `modern-web-guidance` | UI and UX work (archetype 2) |
+| `animate-ui` | Animated React components. License forbids redistributing the components, so install it from its own repo |
+| Parts of `designer` | The `design-taste-frontend`, `logo-design` and `canvas-design` modules (image, font and logo libraries), plus modules whose license could not be confirmed. See the notices file |
 | `composio` | Third-party app connections |
 | `ppt`, `linkedin-agent`, `ai-video-editor` | Decks, posts and video |
 | `finance`, `legal`, `operations` | Business lanes |
