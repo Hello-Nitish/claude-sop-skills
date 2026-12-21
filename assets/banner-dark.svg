@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">claude-sop-skills</title>
+  <desc id="d">A lifecycle orchestrator skill set for Claude Code: size the task, route it, verify it.</desc>
+  <rect width="1200" height="320" rx="16" fill="#0d1117"/>
+  <g stroke="#21262d" stroke-width="1">
+    <path d="M0 80H1200M0 160H1200M0 240H1200"/>
+    <path d="M300 0V320M600 0V320M900 0V320"/>
+  </g>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="64" y="132" font-size="22" fill="#7d8590">$ /sop</text>
+    <text x="64" y="196" font-size="64" font-weight="700" fill="#e6edf3">claude-sop-skills</text>
+    <text x="64" y="244" font-size="22" fill="#7d8590">Size it. Route it. Verify it.</text>
+  </g>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700">
+    <rect x="860" y="96" width="56" height="56" rx="8" fill="none" stroke="#3fb950" stroke-width="2"/><text x="888" y="132" text-anchor="middle" fill="#3fb950">S</text>
+    <rect x="932" y="96" width="56" height="56" rx="8" fill="none" stroke="#58a6ff" stroke-width="2"/><text x="960" y="132" text-anchor="middle" fill="#58a6ff">M</text>
+    <rect x="1004" y="96" width="56" height="56" rx="8" fill="none" stroke="#d29922" stroke-width="2"/><text x="1032" y="132" text-anchor="middle" fill="#d29922">L</text>
+    <rect x="1076" y="96" width="56" height="56" rx="8" fill="none" stroke="#f85149" stroke-width="2"/><text x="1104" y="132" text-anchor="middle" fill="#f85149">XL</text>
+  </g>
+</svg>
