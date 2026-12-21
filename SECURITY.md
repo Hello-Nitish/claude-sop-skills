@@ -4,7 +4,7 @@
 
 - **Secrets:** GitHub, OpenAI/Anthropic, AWS, Slack and Google key patterns, JWTs, private key headers, and `.env`, `.pem`, `.key`, `.enc` files. None found.
 - **Personal data:** email addresses, phone patterns, usernames, and absolute local paths. Only placeholder values (for example `user@example.com`) remain.
-- **Scripts:** `eval`/`exec`, `shell=True`, `os.system`, network calls and obfuscation in every `.py`, `.ps1`, `.sh` and `.js` file. No network or obfuscation patterns found. One test fixture decodes a bundled base64 blob.
+- **Scripts:** `eval`/`exec`, `shell=True`, `os.system`, network calls and obfuscation in every `.py`, `.ps1`, `.sh` and `.js` file. Outside the security scanner (see below), no network or obfuscation patterns were found. One test fixture decodes a bundled base64 blob.
 
 ## Notes on the security skill
 
