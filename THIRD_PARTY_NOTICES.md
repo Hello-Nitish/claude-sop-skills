@@ -37,8 +37,17 @@ Licenses were checked against each upstream repository's `LICENSE` file on 2026-
 | `skills/watermelon-ui`, `skills/make-interfaces-feel-better` | [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform) | MIT (`LICENSE` kept in each folder) | See file |
 | `skills/bencho` | [cabralorenzo/bencho](https://github.com/cabralorenzo/bencho) | MIT (`LICENSE` kept). Two sounds are rebuilt from [cuelume](https://cuelume.dev) by Daniel Belyi, MIT. The Bencho name and goat mark are not covered by the license | Lorenzo Cabra |
 | `skills/better-interface-pack` | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | MIT (`LICENSE` kept in the folder) | See file |
+| `skills/ppt/modules/ppt-builder/modules/ppt-master` | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | MIT (`LICENSE` kept in the folder) | Hugo He |
+| `skills/ppt/modules/frontend-slides` | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | MIT (`LICENSE` kept in the folder) | See file |
+| `skills/ppt/modules/infographic` | [amigoscode/infographics-skill](https://github.com/amigoscode/infographics-skill) | MIT (`LICENSE` kept in the folder) | See file |
+| `skills/ppt/modules/pptx` | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 (`LICENSE.txt` kept in the folder) | Anthropic |
+| `skills/hyperframes` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 (text in `LICENSES/Apache-2.0.txt`) | Copyright 2026 HeyGen, Inc. Its bundled fonts keep their OFL texts |
+| `skills/ffmpeg-skill` | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | MIT (`LICENSE` kept in the folder) | See file |
+| `skills/ai-video-editor/modules/manim-skill`, `thumbnail-first-frame` | `LICENSE` kept in each folder | MIT | See files |
+| `skills/ai-video-editor/modules/animation-basics`, `motion-canvas`, `motion-canvas-agent` | `LICENSE` kept in each folder | Apache-2.0 | See files |
+| `skills/finance`, `skills/legal` | Anthropic plugins synced by Claude Desktop | Apache-2.0 (`LICENSE` kept in each folder) | See file |
 
-The skills `migration`, `maintenance`, `student-app-builder`, `replica`, `reverse-engineer-anything`, `design-craft`, `graphviz`, `version-control`, `project-kt`, `multi-agent-basic`, `karpathy` and the `repo-ops` modules `issue-triage` and `pr-review` have no recorded upstream and are published as original work under the root MIT license.
+The skills `migration`, `maintenance`, `student-app-builder`, `replica`, `reverse-engineer-anything`, `design-craft`, `graphviz`, `linkedin-agent`, `canva-edit`, `version-control`, `project-kt`, `multi-agent-basic`, `karpathy` and the `repo-ops` modules `issue-triage` and `pr-review` have no recorded upstream and are published as original work under the root MIT license.
 
 Where a module was modified, it is marked as adapted in its `PROVENANCE.md`.
 
@@ -59,6 +68,11 @@ These were in the original skill set but are not redistributed because a license
 | `testing/modules/property-based-testing` | Based on [trailofbits/skills](https://github.com/trailofbits/skills) | CC-BY-SA-4.0 (share-alike), same reason |
 | `animate-ui` (standalone and inside `designer`) | [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) | MIT plus Commons Clause: components may not be redistributed in original form, alone or in a bundle |
 | `unstill` | unstill.dev | Pointer only, no public repo, no license stated |
+| `operations` | Anthropic plugin synced by Claude Desktop | The source folder had no LICENSE file |
+| `ai-video-editor/modules/remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | No license file upstream |
+| `ppt/modules/nanobanana-ppt` | op7418/NanoBanana-PPT-Skills | No license found upstream |
+| `ppt/.../ppt-master/templates/icons`, `sounds`, `brands`, `decks` | ppt-master bundles third-party icon sets, sound libraries and corporate brand templates | Third-party terms and trademarks, and about 50 MB. Install ppt-master from its repo for these |
+| `hyperframes/.../audio/assets/sfx/*.mp3` | Pixabay sound effects | The Pixabay Content License does not allow redistributing the files as-is |
 | `designer/modules/design-taste-frontend`, `logo-design`, `canvas-design` | leonxlnx/taste-skill, kaankiziltug/logo-design-skill, anthropics/skills | MIT or Apache upstream, but they carry about 55 MB of photos, logo libraries and fonts whose individual licenses I did not verify |
 | `designer/modules/react-best-practices`, `composition-patterns`, `react-view-transitions`, `web-design-guidelines`, `shadcn-ui` | vercel-labs/agent-skills and others | No license found upstream |
 | `designer/modules` animation and `design-*` modules (for example `design-animate`, `design-choreograph`, `design-gestures`, `knobs`, `fix-layout-shift`) | Several, mostly [emilkowalski/skills](https://github.com/emilkowalski/skills) | No license file shipped with the module and no per-module origin recorded, so I could not confirm the terms |

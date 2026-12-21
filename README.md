@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge"></a>
-  <img alt="29 skills" src="https://img.shields.io/badge/skills-29-58a6ff?style=for-the-badge">
+  <img alt="35 skills" src="https://img.shields.io/badge/skills-35-58a6ff?style=for-the-badge">
   <img alt="19 modules" src="https://img.shields.io/badge/sop%20modules-19-bc8cff?style=for-the-badge">
   <img alt="Claude Code" src="https://img.shields.io/badge/for-Claude%20Code-d29922?style=for-the-badge">
   <a href="SECURITY.md"><img alt="Audited for secrets and personal data" src="https://img.shields.io/badge/audited-secrets%20%2B%20PII-8b949e?style=for-the-badge"></a>
@@ -195,7 +195,7 @@ Size L and XL work walks four stages in order. Small tasks skip this and go stra
 
 ## 📦 What's in the box
 
-Twenty-nine skills in three groups: the **core** that `/sop` always leans on, the **engineering lane** it routes to for testing, security, migrations and more, and the **design lane** for UI work (archetype 2). Open any row for what it does and when it matters.
+Thirty-five skills in four groups: the **core** that `/sop` always leans on, the **engineering lane** for testing, security, migrations and more, the **design lane** for UI work (archetype 2), and the **media and business lane** for decks, video, posts, finance and legal (archetype 4). Open any row for what it does and when it matters.
 
 ### Core
 
@@ -436,6 +436,53 @@ Design-engineering details: shadows, borders, radius, typography, hover and pres
 
 </details>
 
+### Media and business lane
+
+Archetype 4 (Research and Growth) routes here. These skills call outside APIs only with keys you provide.
+
+<details>
+<summary><b><code>ppt</code></b>: research-first decks and native PowerPoint</summary>
+
+<br>
+
+Starts from research and a narrative, then builds an editable `.pptx` with a render, lint and fix quality loop, or an animated HTML deck. Modules: **ppt-builder** (built on ppt-master), **frontend-slides**, **infographic** and **pptx**. Brand template packs, the 12,000-icon library and the sound libraries are not included, because of their licenses and size.
+
+</details>
+
+<details>
+<summary><b><code>ai-video-editor</code></b>, <b><code>ffmpeg-skill</code></b> and <b><code>hyperframes</code></b>: video and audio</summary>
+
+<br>
+
+- **ffmpeg-skill**: local FFmpeg tools for cut, join, reframe, speed, captions, overlays, silence removal, loudness and platform exports.
+- **hyperframes**: write a video as HTML and render it to MP4. Launch films, explainers, charts, captions and title cards.
+- **ai-video-editor**: the router that picks between them, plus **manim-skill** (math animation), **motion-canvas**, **thumbnail-first-frame** (click-through and first-frame checks) and **canva-edit** (drive the Canva desktop app).
+
+The bundled stock sound effects are not included. Hyperframes works without them.
+
+</details>
+
+<details>
+<summary><b><code>linkedin-agent</code></b>: a writing and engagement pack that never posts</summary>
+
+<br>
+
+Eleven modules covering post hooks, comments, replies, profile scoring, a weekly plan, a long-form repurposer, carousels, DMs, inbox triage and an audit. It writes drafts only. You post them.
+
+</details>
+
+<details>
+<summary><b><code>finance</code></b> and <b><code>legal</code></b>: accounting and contracts</summary>
+
+<br>
+
+- **finance**: journal entries and accruals, month-end close, reconciliation, financial statements, variance analysis and SOX 404 testing.
+- **legal**: contract review against a negotiation playbook, NDA triage, vendor checks, compliance checks, risk assessment, meeting briefs and signature routing.
+
+These are working aids, not professional advice. Have a qualified person review anything that matters.
+
+</details>
+
 ### Modules inside `sop`
 
 <details>
@@ -591,8 +638,8 @@ Only modules whose license allows redistribution are included. Everything left o
 | `animate-ui` | Animated React components. License forbids redistributing the components, so install it from its own repo |
 | Parts of `designer` | The `design-taste-frontend`, `logo-design` and `canvas-design` modules (image, font and logo libraries), plus modules whose license could not be confirmed. See the notices file |
 | `composio` | Third-party app connections |
-| `ppt`, `linkedin-agent`, `ai-video-editor` | Decks, posts and video |
-| `finance`, `legal`, `operations` | Business lanes |
+| `remotion-best-practices` | React video. Upstream has no license file, so it is not included |
+| `operations` | Process, risk and runbook skill. Its source had no license file, so it is not included |
 | `clawsec`, `better-auth`, `semgrep-rules` | Parts of the original security skill not redistributed here for license reasons. See the notices file |
 
 ## 📜 Credits and licenses

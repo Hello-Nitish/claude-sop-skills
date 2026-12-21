@@ -13,6 +13,9 @@
 
 - The `designer` skill's `hallmark` and `design-impeccable` modules ship Node scripts that capture screenshots, call an image-generation API when you configure one, or run a local preview server. Read `scripts/` in those modules before running them.
 
+- The `ppt`, `hyperframes` and `ffmpeg-skill` scripts call outside services only with API keys you set yourself (image and speech generation, stock media search, HeyGen). They read keys from environment variables. `.env.example` files contain placeholders only. `ffmpeg-skill` runs the local FFmpeg binary, and `manim-skill`'s subtitle linter runs Python from the file you point it at.
+- `ppt/modules/infographic/install.sh` mentions a `curl ... | bash` install line in a comment. Do not run it unread.
+
 ## Your responsibility
 
 Skills and their hook scripts run with your agent's permissions. Read them before installing, and keep your own secrets out of any skill folder.
