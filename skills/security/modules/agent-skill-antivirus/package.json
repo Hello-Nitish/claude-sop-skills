@@ -1,0 +1,61 @@
+{
+  "name": "claude-skill-antivirus",
+  "version": "2.2.1",
+  "description": "A secure Claude Skills installer with comprehensive malicious operation detection - Skills 安裝器 + 防毒軟體",
+  "main": "src/lib.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/lib.js"
+  },
+  "bin": {
+    "claude-skill-antivirus": "src/index.js",
+    "skill-install": "src/index.js",
+    "claude-skill-av": "src/index.js",
+    "skill-batch-scan": "src/batch-scanner.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "test:examples": "node src/index.js ./examples/safe-skill --scan-only && node src/index.js ./examples/malicious-skill --scan-only"
+  },
+  "keywords": [
+    "claude",
+    "skills",
+    "installer",
+    "security",
+    "antivirus",
+    "malware-detection",
+    "ai-safety",
+    "prompt-injection",
+    "data-exfiltration",
+    "claude-code",
+    "anthropic"
+  ],
+  "author": "Lucas Wang <support@claude-world.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "files": [
+    "src/**/*",
+    "examples/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "chalk": "^6.0.1",
+    "commander": "^15.0.0",
+    "inquirer": "^14.2.4",
+    "ora": "^9.4.1",
+    "yaml": "^2.9.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/claude-world/claude-skill-antivirus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/claude-world/claude-skill-antivirus/issues"
+  },
+  "homepage": "https://github.com/claude-world/claude-skill-antivirus#readme"
+}

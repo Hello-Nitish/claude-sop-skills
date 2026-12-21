@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge"></a>
-  <img alt="9 skills" src="https://img.shields.io/badge/skills-9-58a6ff?style=for-the-badge">
+  <img alt="20 skills" src="https://img.shields.io/badge/skills-20-58a6ff?style=for-the-badge">
   <img alt="19 modules" src="https://img.shields.io/badge/sop%20modules-19-bc8cff?style=for-the-badge">
   <img alt="Claude Code" src="https://img.shields.io/badge/for-Claude%20Code-d29922?style=for-the-badge">
   <a href="SECURITY.md"><img alt="Audited for secrets and personal data" src="https://img.shields.io/badge/audited-secrets%20%2B%20PII-8b949e?style=for-the-badge"></a>
@@ -195,7 +195,9 @@ Size L and XL work walks four stages in order. Small tasks skip this and go stra
 
 ## 📦 What's in the box
 
-Nine skills. Open any row for what it does and when it matters.
+Twenty skills in two groups: the **core** that `/sop` always leans on, and the **engineering lane** it routes to for testing, security, migrations and more. Open any row for what it does and when it matters.
+
+### Core
 
 <details open>
 <summary><b><code>sop</code></b>: the router and orchestrator</summary>
@@ -280,6 +282,97 @@ DAG task scheduling plus a live token budget. Roles are tiered (Architect, Speci
 <br>
 
 Brainstorming before building, four-phase root-cause debugging, red-green TDD, rigorous handling of code review feedback, git worktrees, and the verification-before-completion gate that blocks "done" without evidence.
+
+</details>
+
+### Engineering lane
+
+These are the skills that archetypes 1, 3, 5 and 6 route to.
+
+<details>
+<summary><b><code>security</code></b>: threat modeling, app-sec guardrails and a skill antivirus</summary>
+
+<br>
+
+Tiered checks: `fast` (secrets and shell-injection grep in seconds), `audit`, `supply-chain`, `auth`. Modules: **threat-modeling** (STRIDE and DREAD), **appsec-guardrails** (OWASP-style review), **agent-skill-antivirus** (a 10-engine scanner for other skills' scripts, manifests and configs, with `malware-trojan-antivirus` as an alias) and **cli-security-guardian** (command injection and shell-escaping review).
+
+Its scanner can download a skill from a URL or GitHub when you ask it to scan one. It only fetches what you point it at.
+
+</details>
+
+<details>
+<summary><b><code>testing</code></b>: unit to end-to-end, plus performance and compatibility</summary>
+
+<br>
+
+Functional, non-functional, change-related (smoke, sanity, regression) and test-strategy modules, plus `web-performance`, `execution-visibility` and `gh-fix-ci` for failing CI runs. Modes include `quick`, `e2e`, `cwv` and `ci`.
+
+</details>
+
+<details>
+<summary><b><code>migration</code></b>: reversible schema, data and API migrations</summary>
+
+<br>
+
+Plans a migration with a dry run and a proven rollback before anything real changes. Modules cover agent settings and workflows moving between tools. Archetype 5 always starts here at size M or above.
+
+</details>
+
+<details>
+<summary><b><code>maintenance</code></b>: Windows 11 health and servicing</summary>
+
+<br>
+
+Read-only inventory first (hardware, drivers, startup, stability), then repairs such as DISM and SFC, and safe disk cleanup. It is Windows only.
+
+</details>
+
+<details>
+<summary><b><code>repo-ops</code></b>: GitHub PRs, issues and recaps</summary>
+
+<br>
+
+Four modules: `pr-review` (batch review by size), `pr-triage` (triage with draft review comments), `issue-triage` (backlog and duplicate detection) and `repo-recap`.
+
+</details>
+
+<details>
+<summary><b><code>thinking-skills</code></b>: 28 structured-reasoning models, loaded one at a time</summary>
+
+<br>
+
+Decision, diagnosis, systems, risk and strategy frames such as pre-mortem, via-negativa and reversibility. Each module is small, and `/sop` loads exactly one. Invoke it by hand. It never applies a frame you did not ask for.
+
+</details>
+
+<details>
+<summary><b><code>plannotator</code></b>: annotate plans, diffs and files for review</summary>
+
+<br>
+
+Plan review, code review and annotation of files, URLs and folders. Useful when you want to mark up a plan before the agent runs it.
+
+</details>
+
+<details>
+<summary><b><code>mcp-builder</code></b>: build good MCP servers</summary>
+
+<br>
+
+A guide to designing and implementing Model Context Protocol servers that let an LLM use an external service well.
+
+</details>
+
+<details>
+<summary><b><code>student-app-builder</code></b>, <b><code>replica</code></b> and <b><code>reverse-engineer-anything</code></b>: archetype 6</summary>
+
+<br>
+
+- **student-app-builder**: a five-stage framework for TypeScript, Bun, Tailwind and SQLite apps, from `INTENT.md` through `SPEC.md` and `PLAN.md` to a desktop, mobile, server or single-file app.
+- **replica**: a clean-room clone pipeline, from reconnaissance and schema planning through design tokens, screens, backend, tests and parity scoring.
+- **reverse-engineer-anything**: explains or reconstructs software from the shipped artifact, with a lookup matrix for native, managed, Electron and firmware targets.
+
+Use these only on software you have the right to analyze.
 
 </details>
 
@@ -435,10 +528,11 @@ Only modules whose license allows redistribution are included. Everything left o
 | Skill | Used for |
 | :-- | :-- |
 | `context-mode` | Output quarantine. Source-available under the Elastic License 2.0, so it is not redistributed here |
-| `security`, `testing` | Security audit and QA lanes |
-| `designer`, `design-craft` | UI and UX work |
-| `composio`, `mcp-builder` | Third-party app connections |
+| `designer`, `design-craft`, `modern-web-guidance` | UI and UX work (archetype 2) |
+| `composio` | Third-party app connections |
+| `ppt`, `linkedin-agent`, `ai-video-editor` | Decks, posts and video |
 | `finance`, `legal`, `operations` | Business lanes |
+| `clawsec`, `better-auth`, `semgrep-rules` | Parts of the original security skill not redistributed here for license reasons. See the notices file |
 
 ## 📜 Credits and licenses
 

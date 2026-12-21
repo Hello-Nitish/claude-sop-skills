@@ -1,0 +1,8 @@
+## 📚 Deep Reference Guides (Load One as Needed)
+- **Format Flags & Constraints**: [`references/target-matrix.md`](target-matrix.md)
+- **Native & Artifacts**: [`references/native-and-artifacts.md`](native-and-artifacts.md)
+- **JavaScript / Electron**: [`references/javascript-applications.md`](javascript-applications.md)
+- **Android APKs**: [`references/android-applications.md`](android-applications.md)
+- **Browser / Runtime**: [`references/runtime-observation.md`](runtime-observation.md)
+- **Evidence Paging & Verification**: [`references/evidence-workflows.md`](evidence-workflows.md)
+- **Connection & Timeout Recovery**: [`references/connection-and-recovery.md`](connection-and-recovery.md)
