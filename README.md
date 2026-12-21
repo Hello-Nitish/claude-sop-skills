@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge"></a>
-  <img alt="35 skills" src="https://img.shields.io/badge/skills-35-58a6ff?style=for-the-badge">
+  <img alt="36 skills" src="https://img.shields.io/badge/skills-36-58a6ff?style=for-the-badge">
   <img alt="19 modules" src="https://img.shields.io/badge/sop%20modules-19-bc8cff?style=for-the-badge">
   <img alt="Claude Code" src="https://img.shields.io/badge/for-Claude%20Code-d29922?style=for-the-badge">
   <a href="SECURITY.md"><img alt="Audited for secrets and personal data" src="https://img.shields.io/badge/audited-secrets%20%2B%20PII-8b949e?style=for-the-badge"></a>
@@ -195,7 +195,7 @@ Size L and XL work walks four stages in order. Small tasks skip this and go stra
 
 ## 📦 What's in the box
 
-Thirty-five skills in four groups: the **core** that `/sop` always leans on, the **engineering lane** for testing, security, migrations and more, the **design lane** for UI work (archetype 2), and the **media and business lane** for decks, video, posts, finance and legal (archetype 4). Open any row for what it does and when it matters.
+Thirty-six skills in four groups: the **core** that `/sop` always leans on, the **engineering lane** for testing, security, migrations and more, the **design lane** for UI work (archetype 2), and the **media and business lane** for decks, video, posts, finance and legal (archetype 4). Open any row for what it does and when it matters.
 
 ### Core
 
