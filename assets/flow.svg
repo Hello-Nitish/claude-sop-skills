@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">How a request moves through /sop</title><desc id="d">Five stages in a row: your task, size it, route it, build it, prove it. A red loop returns from the proof stage to sizing when a check fails.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .s{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.flow{stroke-dasharray:6 8;animation:dash 1.2s linear infinite} @keyframes dash{to{stroke-dashoffset:-14}}
+.back{stroke-dasharray:5 7;animation:dashb 1.4s linear infinite} @keyframes dashb{to{stroke-dashoffset:12}}
+.n0{animation:hl0 10s ease-in-out infinite} @keyframes hl0{0%,0.0%{opacity:0}4.5%{opacity:1}9.0%,100%{opacity:0}}.n1{animation:hl1 10s ease-in-out infinite} @keyframes hl1{0%,16.0%{opacity:0}25.0%{opacity:1}34.0%,100%{opacity:0}}.n2{animation:hl2 10s ease-in-out infinite} @keyframes hl2{0%,41.0%{opacity:0}50.0%{opacity:1}59.0%,100%{opacity:0}}.n3{animation:hl3 10s ease-in-out infinite} @keyframes hl3{0%,66.0%{opacity:0}75.0%{opacity:1}84.0%,100%{opacity:0}}.n4{animation:hl4 10s ease-in-out infinite} @keyframes hl4{0%,91.0%{opacity:0}95.5%{opacity:1}100.0%,100%{opacity:0}}
+</style>
+<rect width="1200" height="430" rx="16" fill="#0d1117"/><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200M0 420H1200M60 0V430M120 0V430M180 0V430M240 0V430M300 0V430M360 0V430M420 0V430M480 0V430M540 0V430M600 0V430M660 0V430M720 0V430M780 0V430M840 0V430M900 0V430M960 0V430M1020 0V430M1080 0V430M1140 0V430" stroke="#1c2128" stroke-width="1" fill="none"/><rect width="1200" height="430" rx="16" fill="none" stroke="#30363d"/><text class="s" x="40" y="54" font-size="22" font-weight="700" fill="#e6edf3" style="font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">How one request moves through /sop</text><text x="40" y="82" font-size="13" fill="#8b949e">Each stage lights up as the packet reaches it. A failed proof sends the work back to sizing.</text><path class="flow" d="M125 190H1085" stroke="#8b949e" stroke-width="2" fill="none"/><g><rect x="30" y="130" width="190" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect class="n0" x="30" y="130" width="190" height="120" rx="12" fill="#58a6ff" fill-opacity=".10" stroke="#58a6ff" stroke-width="2.5"/>
+<text x="44" y="156" font-size="12" fill="#58a6ff">01</text>
+<text x="44" y="182" font-size="19" font-weight="700" fill="#e6edf3">Your task</text>
+<text x="44" y="210" font-size="12" fill="#8b949e">/sop &lt;what you want&gt;</text>
+<text x="44" y="228" font-size="12" fill="#8b949e">plain-language ask</text></g><g><rect x="270" y="130" width="190" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect class="n1" x="270" y="130" width="190" height="120" rx="12" fill="#3fb950" fill-opacity=".10" stroke="#3fb950" stroke-width="2.5"/>
+<text x="284" y="156" font-size="12" fill="#3fb950">02</text>
+<text x="284" y="182" font-size="19" font-weight="700" fill="#e6edf3">Size it</text>
+<text x="284" y="210" font-size="12" fill="#8b949e">Step 0A: S, M, L or XL</text>
+<text x="284" y="228" font-size="12" fill="#8b949e">risk raises, never lowers</text></g><g><rect x="510" y="130" width="190" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect class="n2" x="510" y="130" width="190" height="120" rx="12" fill="#bc8cff" fill-opacity=".10" stroke="#bc8cff" stroke-width="2.5"/>
+<text x="524" y="156" font-size="12" fill="#bc8cff">03</text>
+<text x="524" y="182" font-size="19" font-weight="700" fill="#e6edf3">Route it</text>
+<text x="524" y="210" font-size="12" fill="#8b949e">pick 1 of 6 archetypes</text>
+<text x="524" y="228" font-size="12" fill="#8b949e">(bugfix, UI, feature...)</text></g><g><rect x="750" y="130" width="190" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect class="n3" x="750" y="130" width="190" height="120" rx="12" fill="#d29922" fill-opacity=".10" stroke="#d29922" stroke-width="2.5"/>
+<text x="764" y="156" font-size="12" fill="#d29922">04</text>
+<text x="764" y="182" font-size="19" font-weight="700" fill="#e6edf3">Build it</text>
+<text x="764" y="210" font-size="12" fill="#8b949e">save point first, then</text>
+<text x="764" y="228" font-size="12" fill="#8b949e">only the skills this tier loads</text></g><g><rect x="990" y="130" width="190" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect class="n4" x="990" y="130" width="190" height="120" rx="12" fill="#3fb950" fill-opacity=".10" stroke="#3fb950" stroke-width="2.5"/>
+<text x="1004" y="156" font-size="12" fill="#3fb950">05</text>
+<text x="1004" y="182" font-size="19" font-weight="700" fill="#e6edf3">Prove it</text>
+<text x="1004" y="210" font-size="12" fill="#8b949e">done-check + fresh exit</text>
+<text x="1004" y="228" font-size="12" fill="#8b949e">code 0, then ledger + stop</text></g><circle r="9" fill="#58a6ff" opacity=".25"><animateMotion dur="10s" repeatCount="indefinite" path="M125 190H1085"/></circle>
+<circle r="5" fill="#58a6ff"><animateMotion dur="10s" repeatCount="indefinite" path="M125 190H1085"/></circle><path class="back" d="M1085 252V318H365V256" stroke="#f85149" stroke-width="2" fill="none"/>
+<path d="M359 262L365 250L371 262" stroke="#f85149" stroke-width="2" fill="none"/>
+<rect x="475" y="338" width="500" height="58" rx="10" fill="#f85149" fill-opacity=".08" stroke="#f85149" stroke-opacity=".5"/>
+<text x="725" y="362" text-anchor="middle" font-size="13" font-weight="700" fill="#f85149">proof failed? escalate on evidence</text>
+<text x="725" y="382" text-anchor="middle" font-size="12" fill="#8b949e">one failed check at S, two at M and above. Never retry the same fix unchanged.</text>
+</svg>

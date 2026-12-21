@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="t d">
+<title id="t">Four size tiers</title><desc id="d">Cards for S, M, L and XL showing what each size looks like, what it loads, when it escalates, and an animated bar for how much context it may spend.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .s{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.bar0{transform-box:fill-box;transform-origin:left;animation:grow0 8s ease-out infinite} @keyframes grow0{0%,0%{transform:scaleX(0)}22%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}.k0{animation:pop0 8s ease-out infinite} @keyframes pop0{0%,0%{opacity:0;transform:translateY(8px)}10%,92%{opacity:1;transform:none}100%{opacity:0}}.bar1{transform-box:fill-box;transform-origin:left;animation:grow1 8s ease-out infinite} @keyframes grow1{0%,4%{transform:scaleX(0)}26%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}.k1{animation:pop1 8s ease-out infinite} @keyframes pop1{0%,4%{opacity:0;transform:translateY(8px)}14%,92%{opacity:1;transform:none}100%{opacity:0}}.bar2{transform-box:fill-box;transform-origin:left;animation:grow2 8s ease-out infinite} @keyframes grow2{0%,8%{transform:scaleX(0)}30%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}.k2{animation:pop2 8s ease-out infinite} @keyframes pop2{0%,8%{opacity:0;transform:translateY(8px)}18%,92%{opacity:1;transform:none}100%{opacity:0}}.bar3{transform-box:fill-box;transform-origin:left;animation:grow3 8s ease-out infinite} @keyframes grow3{0%,12%{transform:scaleX(0)}34%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}.k3{animation:pop3 8s ease-out infinite} @keyframes pop3{0%,12%{opacity:0;transform:translateY(8px)}22%,92%{opacity:1;transform:none}100%{opacity:0}}
+</style>
+<rect width="1200" height="470" rx="16" fill="#0d1117"/><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200M0 420H1200M60 0V470M120 0V470M180 0V470M240 0V470M300 0V470M360 0V470M420 0V470M480 0V470M540 0V470M600 0V470M660 0V470M720 0V470M780 0V470M840 0V470M900 0V470M960 0V470M1020 0V470M1080 0V470M1140 0V470" stroke="#1c2128" stroke-width="1" fill="none"/><rect width="1200" height="470" rx="16" fill="none" stroke="#30363d"/><text class="s" x="40" y="52" font-size="22" font-weight="700" fill="#e6edf3" style="font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Four sizes, four budgets</text><text x="40" y="78" font-size="13" fill="#8b949e">The bar shows how much of the skill set a tier is allowed to load (illustrative, not a token count).</text><g class="k0"><rect x="30" y="104" width="270" height="318" rx="14" fill="#161b22" stroke="#3fb950" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="50" y="162" font-size="52" font-weight="700" fill="#3fb950">S</text>
+<text x="280" y="150" text-anchor="end" font-size="13" fill="#8b949e">profile</text><text x="280" y="170" text-anchor="end" font-size="16" font-weight="700" fill="#e6edf3">eco</text>
+<text x="50" y="206" font-size="11" fill="#8b949e">LOOKS LIKE</text>
+<text x="50" y="226" font-size="13" fill="#e6edf3">One file or bug,</text><text x="50" y="244" font-size="13" fill="#e6edf3">clear ask, easy to undo</text>
+<text x="50" y="278" font-size="11" fill="#8b949e">LOADS</text>
+<text x="50" y="298" font-size="13" fill="#e6edf3">the fast path only</text><text x="50" y="316" font-size="13" fill="#e6edf3">no helper agents</text>
+<text x="50" y="348" font-size="12" fill="#3fb950">escalate after 1 failed check</text>
+<rect x="50" y="372" width="230" height="12" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect class="bar0" x="50" y="372" width="51" height="12" rx="6" fill="#3fb950"/>
+<text x="50" y="406" font-size="11" fill="#8b949e">context loaded</text></g><g class="k1"><rect x="322" y="104" width="270" height="318" rx="14" fill="#161b22" stroke="#58a6ff" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="342" y="162" font-size="52" font-weight="700" fill="#58a6ff">M</text>
+<text x="572" y="150" text-anchor="end" font-size="13" fill="#8b949e">profile</text><text x="572" y="170" text-anchor="end" font-size="16" font-weight="700" fill="#e6edf3">balanced</text>
+<text x="342" y="206" font-size="11" fill="#8b949e">LOOKS LIKE</text>
+<text x="342" y="226" font-size="13" fill="#e6edf3">A few files,</text><text x="342" y="244" font-size="13" fill="#e6edf3">clear spec</text>
+<text x="342" y="278" font-size="11" fill="#8b949e">LOADS</text>
+<text x="342" y="298" font-size="13" fill="#e6edf3">the archetype's full chain</text><text x="342" y="316" font-size="13" fill="#e6edf3">e.g. tdd + security + tests</text>
+<text x="342" y="348" font-size="12" fill="#58a6ff">escalate after 2 failed checks</text>
+<rect x="342" y="372" width="230" height="12" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect class="bar1" x="342" y="372" width="115" height="12" rx="6" fill="#58a6ff"/>
+<text x="342" y="406" font-size="11" fill="#8b949e">context loaded</text></g><g class="k2"><rect x="614" y="104" width="270" height="318" rx="14" fill="#161b22" stroke="#d29922" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="634" y="162" font-size="52" font-weight="700" fill="#d29922">L</text>
+<text x="864" y="150" text-anchor="end" font-size="13" fill="#8b949e">profile</text><text x="864" y="170" text-anchor="end" font-size="16" font-weight="700" fill="#e6edf3">deep</text>
+<text x="634" y="206" font-size="11" fill="#8b949e">LOOKS LIKE</text>
+<text x="634" y="226" font-size="13" fill="#e6edf3">Cross-module work</text><text x="634" y="244" font-size="13" fill="#e6edf3">or an unclear spec</text>
+<text x="634" y="278" font-size="11" fill="#8b949e">LOADS</text>
+<text x="634" y="298" font-size="13" fill="#e6edf3">M, plus a plan file</text><text x="634" y="316" font-size="13" fill="#e6edf3">and independent verification</text>
+<text x="634" y="348" font-size="12" fill="#d29922">escalate after 2 failed checks</text>
+<rect x="634" y="372" width="230" height="12" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect class="bar2" x="634" y="372" width="179" height="12" rx="6" fill="#d29922"/>
+<text x="634" y="406" font-size="11" fill="#8b949e">context loaded</text></g><g class="k3"><rect x="906" y="104" width="270" height="318" rx="14" fill="#161b22" stroke="#f85149" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="926" y="162" font-size="52" font-weight="700" fill="#f85149">XL</text>
+<text x="1156" y="150" text-anchor="end" font-size="13" fill="#8b949e">profile</text><text x="1156" y="170" text-anchor="end" font-size="16" font-weight="700" fill="#e6edf3">team</text>
+<text x="926" y="206" font-size="11" fill="#8b949e">LOOKS LIKE</text>
+<text x="926" y="226" font-size="13" fill="#e6edf3">Multi-domain, migration,</text><text x="926" y="244" font-size="13" fill="#e6edf3">many files</text>
+<text x="926" y="278" font-size="11" fill="#8b949e">LOADS</text>
+<text x="926" y="298" font-size="13" fill="#e6edf3">L, plus a multi-agent DAG</text><text x="926" y="316" font-size="13" fill="#e6edf3">with a token ledger</text>
+<text x="926" y="348" font-size="12" fill="#f85149">escalate after 2 failed checks</text>
+<rect x="926" y="372" width="230" height="12" rx="6" fill="#0d1117" stroke="#30363d"/>
+<rect class="bar3" x="926" y="372" width="230" height="12" rx="6" fill="#f85149"/>
+<text x="926" y="406" font-size="11" fill="#8b949e">context loaded</text></g><text x="600" y="452" text-anchor="middle" font-size="13" fill="#8b949e">Risk raises the tier, never lowers it: secrets, auth, deleting or migrating data, anything public, money.</text>
+</svg>
