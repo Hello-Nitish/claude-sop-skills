@@ -78,3 +78,39 @@ These were in the original skill set but are not redistributed because a license
 | `designer/modules` animation and `design-*` modules (for example `design-animate`, `design-choreograph`, `design-gestures`, `knobs`, `fix-layout-shift`) | Several, mostly [emilkowalski/skills](https://github.com/emilkowalski/skills) | No license file shipped with the module and no per-module origin recorded, so I could not confirm the terms |
 
 Install the upstream versions directly if you want them.
+
+## Added in the extras batch
+
+| Component | Upstream | License | Notes |
+| :-- | :-- | :-- | :-- |
+| `skills/agent-reach` | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | MIT (`LICENSE` kept) | |
+| `skills/bypass-crawl4ai` | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Apache-2.0 (`LICENSE` kept) | |
+| `skills/chrome-extensions` | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 (`LICENSE` kept) | |
+| `skills/design-patterns`, `performance`, `ship`, `rtk` | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Apache-2.0 (`LICENSE` kept) | |
+| `skills/impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 (`LICENSE` kept) | |
+| `skills/qa-testing-autonomous-playwright` | [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | MIT (`LICENSE` kept) | |
+| `skills/art_connect` | [kosecom/art-cli](https://github.com/kosecom/art-cli) | MIT (`LICENSE` kept). Connected apps keep their own licenses | |
+| `skills/seo` | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT (`LICENSE.txt` kept) | |
+| `skills/threejs-parallax` | Bundled `LICENSE` | MIT | |
+| `skills/multi-docling-model-parser`, `skills/canva-edit` | Recorded as original work | Root MIT license | Origin recorded as custom, not third-party |
+
+### Excluded in this batch
+
+| Component | Reason |
+| :-- | :-- |
+| `animate-ui` | MIT plus Commons Clause: components may not be sold or redistributed in original form, alone or in a bundle |
+| `context-mode` | Elastic License 2.0 |
+| `mirofish` | AGPL-3.0, a strong copyleft license |
+| `md-marker`, `ocr-marker` | Upstream code is Apache-2.0, but the model weights these tools use carry separate terms I did not verify |
+| `composio` | No license. Also contains local vault paths and encryption details |
+| `unstill` | No license and no public source |
+| `remotion-best-practices` | No license upstream |
+| `operations` | No license file |
+
+### Held for confirmation of origin
+
+These have no license file and no recorded upstream, or are named after real creators' styles. They stay out until the owner confirms they can be published: `a11y-debugging`, `android-cli-plugin`, `breakdown`, `chrome-devtools`, `compose-preview`, `cookie-debugging`, `dan-koe`, `debug-optimize-lcp`, `device-hub`, `graph`, `kurzgesagt`, `low-poly`, `map-route`, `memory-leak-debugging`, `minecraft`, `minimalistic-graphics`, `stick-figure`, `trello-use`, `troubleshooting`, `zach-3d-films`, `zach-d-films`.
+
+### Already in the repo
+
+`lottie-animator`, `manim-skill`, `motion-canvas` and `thumbnail-first-frame` are included inside the `designer` and `ai-video-editor` skills, so they are not repeated at the top level.

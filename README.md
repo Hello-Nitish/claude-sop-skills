@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3fb950?style=for-the-badge"></a>
-  <img alt="36 skills" src="https://img.shields.io/badge/skills-36-58a6ff?style=for-the-badge">
+  <img alt="50 skills" src="https://img.shields.io/badge/skills-50-58a6ff?style=for-the-badge">
   <img alt="19 modules" src="https://img.shields.io/badge/sop%20modules-19-bc8cff?style=for-the-badge">
   <img alt="Claude Code" src="https://img.shields.io/badge/for-Claude%20Code-d29922?style=for-the-badge">
   <a href="SECURITY.md"><img alt="Audited for secrets and personal data" src="https://img.shields.io/badge/audited-secrets%20%2B%20PII-8b949e?style=for-the-badge"></a>
@@ -195,7 +195,7 @@ Size L and XL work walks four stages in order. Small tasks skip this and go stra
 
 ## 📦 What's in the box
 
-Thirty-six skills in four groups: the **core** that `/sop` always leans on, the **engineering lane** for testing, security, migrations and more, the **design lane** for UI work (archetype 2), and the **media and business lane** for decks, video, posts, finance and legal (archetype 4). Open any row for what it does and when it matters.
+Fifty skills in five groups: the **core** that `/sop` always leans on, the **engineering lane** for testing, security, migrations and more, the **design lane** for UI work (archetype 2), the **media and business lane** for decks, video, posts, finance and legal (archetype 4), and an **extras** group of 14 more skills for web, browser, search and research tasks. Open any row for what it does and when it matters.
 
 ### Core
 
@@ -483,6 +483,24 @@ These are working aids, not professional advice. Have a qualified person review 
 
 </details>
 
+### Extras
+
+Fourteen more skills. Each one keeps its own license file or has a note on origin.
+
+| Skill | What it does | License |
+| :-- | :-- | :-- |
+| `agent-reach` | Reads and searches the web across platforms | MIT |
+| `bypass-crawl4ai` | Scrapes pages, including JavaScript-heavy ones, with crawl4ai | Apache-2.0 |
+| `chrome-extensions` | Builds Manifest V3 Chrome extensions | Apache-2.0 |
+| `seo` | Site and page SEO audits, Core Web Vitals and GEO | MIT |
+| `impeccable` | Design, critique, audit and polish for frontend work | Apache-2.0 |
+| `qa-testing-autonomous-playwright` | Playwright browser tests: scripts, screenshots, responsive and link checks | MIT |
+| `art_connect` | Connects to ArtCraft creative apps through their CLI (the apps keep their own licenses) | MIT |
+| `design-patterns`, `performance`, `ship`, `rtk` | Rust design patterns, CLI performance, PR shipping and a token-saving command wrapper | Apache-2.0 |
+| `threejs-parallax` | 2.5D layered parallax with Three.js | MIT |
+| `multi-docling-model-parser` | Converts documents into structured sidecars for downstream use | Original work (root MIT) |
+| `canva-edit` | Drives the Canva desktop app with computer-use tools | Original work (root MIT) |
+
 ### Modules inside `sop`
 
 <details>
@@ -640,7 +658,14 @@ Only modules whose license allows redistribution are included. Everything left o
 | `composio` | Third-party app connections |
 | `remotion-best-practices` | React video. Upstream has no license file, so it is not included |
 | `operations` | Process, risk and runbook skill. Its source had no license file, so it is not included |
+| `animate-ui`, `context-mode`, `mirofish`, `md-marker`, `ocr-marker`, `composio`, `unstill`, `remotion-best-practices`, `operations` | Excluded for license or data reasons, or not verified. See the notices file |
 | `clawsec`, `better-auth`, `semgrep-rules` | Parts of the original security skill not redistributed here for license reasons. See the notices file |
+
+## ⚖️ Legal
+
+- **Disclaimer:** see [DISCLAIMER.md](DISCLAIMER.md). Skills are provided as is. Finance and legal skills are not advice. Output may be wrong, and agents act on what you install.
+- **Licenses:** the original work is MIT ([LICENSE](LICENSE)). Third-party material keeps its own license. See the notices file.
+- **Trademarks:** names of products, companies and creators describe compatibility or source only. They do not imply endorsement.
 
 ## 📜 Credits and licenses
 
